@@ -1,4 +1,5 @@
 node_modules/
+android/.kotlin/
 .expo/
 dist/
 npm-debug.*
