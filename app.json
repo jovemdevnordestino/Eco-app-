@@ -12,7 +12,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#0D4F3C"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.ecoeletronico.app"
@@ -23,6 +25,12 @@
         "backgroundColor": "#0D4F3C"
       },
       "package": "com.ecoeletronico.app"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "70b9470b-e831-4e58-8cf6-6ddef325089a"
+      }
+    },
+    "owner": "jeferson4733"
   }
 }
