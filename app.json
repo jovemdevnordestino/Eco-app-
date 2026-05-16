@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "EcoCollect",
+    "slug": "eletronico-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D4F3C"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ecoeletronico.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D4F3C"
+      },
+      "package": "com.ecoeletronico.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "70b9470b-e831-4e58-8cf6-6ddef325089a"
+      }
+    },
+    "owner": "jeferson4733"
+  }
+}
